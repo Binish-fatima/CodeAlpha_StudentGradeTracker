@@ -62,7 +62,7 @@ CodeAlpha_StudentGradeTracker/
 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/StudentGradeTracker.git
+git clone https://github.com/Binish-fatima/CodeAlpha_StudentGradeTracker.git
 ```
 
 2. Open the project in VS Code or any Java IDE.
