@@ -1,6 +1,5 @@
-# CodeAlpha_StudentGradeTracker
-A Java Swing GUI application developed as Task 1 for the 
-**CodeAlpha Java Programming Internship**. This application helps users manage student grades by allowing them to add, view, and delete student records while automatically calculating grades and displaying performance statistics.
+# StudentGradeTracker
+A Java Swing GUI application .This application helps users manage student grades by allowing them to add, view, and delete student records while automatically calculating grades and displaying performance statistics.
 
 
 ---
@@ -50,8 +49,8 @@ The Student Grade Tracker is designed to simplify student grade management throu
 ## 📁 Project Structure
 
 ```
-CodeAlpha_StudentGradeTracker/
-│── CodeAlpha_StudentGradeTracker.java
+StudentGradeTracker/
+│── StudentGradeTracker.java
 │── README.md
 ```
 
@@ -62,7 +61,7 @@ CodeAlpha_StudentGradeTracker/
 1. Clone the repository
 
 ```bash
-git clone https://github.com/Binish-fatima/CodeAlpha_StudentGradeTracker.git
+git clone https://github.com/Binish-fatima/StudentGradeTracker.git
 ```
 
 2. Open the project in VS Code or any Java IDE.
@@ -70,7 +69,7 @@ git clone https://github.com/Binish-fatima/CodeAlpha_StudentGradeTracker.git
 3. Compile the program
 
 ```bash
-javac CodeAlphaStudentGradeTracker.java
+javac StudentGradeTracker.java
 ```
 
 4. Run the application
@@ -97,7 +96,7 @@ This project helped strengthen my understanding of:
 
 ## 📸 Preview
 
-<img width="449" height="347" alt="image" src="https://github.com/user-attachments/assets/e7cfe24d-c2c4-4465-a179-3b096877b97b" />
+
 <img width="626" height="444" alt="image" src="https://github.com/user-attachments/assets/fe9b8caf-5f3f-4112-a95d-87f91c79d330" />
 <img width="623" height="442" alt="image" src="https://github.com/user-attachments/assets/32158ab4-fa1a-4e4f-af65-64671afefb06" />
 
@@ -111,13 +110,12 @@ This project helped strengthen my understanding of:
 
 Artificial Intelligence Student AT Sukkar IBA University 
 
-**CodeAlpha Java Programming Intern**
 
 ---
 
 ## 🙏 Acknowledgement
 
-This project was developed as **Task 1** of the **CodeAlpha Java Programming Internship** to demonstrate Java programming fundamentals, GUI development, and data management using Object-Oriented Programming concepts.
+This project was developed  to demonstrate Java programming fundamentals, GUI development, and data management using Object-Oriented Programming concepts.
 
 ---
 
